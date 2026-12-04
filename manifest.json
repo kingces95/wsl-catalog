@@ -1,0 +1,15 @@
+{
+  "ModernDistributions": {
+    "Deskport": [
+      {
+        "Name": "Deskport-1.0.0",
+        "FriendlyName": "Deskport 1.0.0",
+        "Default": true,
+        "Amd64Url": {
+          "Url": "https://github.com/kingces95/wsl-catalog/releases/download/deskport-v1.0.0/deskport-1.0.0-amd64.wsl",
+          "Sha256": "0xe94c9e825198dfff3fec62333b3674b2f2df020e8d1000dd988a11dd4234b323"
+        }
+      }
+    ]
+  }
+}
