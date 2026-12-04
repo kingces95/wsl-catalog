@@ -2,9 +2,18 @@
   "ModernDistributions": {
     "Deskport": [
       {
+        "Name": "Deskport-1.0.1",
+        "FriendlyName": "Deskport 1.0.1",
+        "Amd64Url": {
+          "Url": "https://github.com/kingces95/wsl-catalog/releases/download/untagged-9aca46c91e32e4dc8fcf/deskport-1.0.1-amd64.wsl",
+          "Sha256": "0xdba75e57845a11cb67720affd649d01a126cf6c7172054012cefcdc7db5d0f1d"
+        },
+        "Default": true
+      },
+      {
         "Name": "Deskport-1.0.0",
         "FriendlyName": "Deskport 1.0.0",
-        "Default": true,
+        "Default": false,
         "Amd64Url": {
           "Url": "https://github.com/kingces95/wsl-catalog/releases/download/deskport-v1.0.0/deskport-1.0.0-amd64.wsl",
           "Sha256": "0xe94c9e825198dfff3fec62333b3674b2f2df020e8d1000dd988a11dd4234b323"
