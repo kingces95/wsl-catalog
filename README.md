@@ -23,7 +23,7 @@ Run these commands under your own Windows profile. Replace `your-vnc-host.exampl
 
 ```powershell
 wsl --list --online
-wsl --install Deskport --no-launch
+wsl --install Deskport --name Deskport --no-launch
 wsl --distribution Deskport --user root --exec deskport-session run your-vnc-host.example:0
 ```
 
